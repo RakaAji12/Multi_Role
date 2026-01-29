@@ -1,0 +1,70 @@
+.character-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-sm);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid transparent;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.character-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--char-color);
+    transform: translateX(2px);
+}
+
+.avatar-container {
+    position: relative;
+    width: 48px;
+    height: 48px;
+}
+
+.avatar-container img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--char-color);
+}
+
+.status-dot {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 12px;
+    height: 12px;
+    background: #555;
+    border-radius: 50%;
+    border: 2px solid var(--bg-panel);
+}
+
+.status-dot.active {
+    background: #00ff9d;
+}
+
+.status-dot.reading {
+    background: #00f3ff;
+}
+
+.status-dot.alert {
+    background: #ffaa00;
+}
+
+.char-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.char-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-main);
+}
+
+.char-role {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
